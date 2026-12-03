@@ -17,9 +17,12 @@ CRATES="
 	alloc-no-stdlib@2.0.4
 	alloc-stdlib@0.2.4
 	allocator-api2@0.2.21
+	alsa-sys@0.4.0
+	alsa@0.11.0
 	android-activity@0.6.1
 	android-properties@0.2.2
 	android_system_properties@0.1.5
+	anyhow@1.0.105
 	anymap3@1.1.0
 	anymore@1.0.0
 	arboard@3.6.1
@@ -66,6 +69,7 @@ CRATES="
 	byteorder-lite@0.1.0
 	byteorder@1.5.0
 	bytes@1.12.1
+	bzip2@0.6.1
 	cairo-sys-rs@0.18.2
 	calloop-wayland-source@0.4.1
 	calloop@0.14.5
@@ -84,6 +88,8 @@ CRATES="
 	const-oid@0.10.2
 	constant_time_eq@0.4.2
 	core-foundation-sys@0.8.7
+	coreaudio-rs@0.14.2
+	cpal@0.18.2
 	cpufeatures@0.3.0
 	crc32fast@1.5.0
 	crop@0.4.3
@@ -98,6 +104,7 @@ CRATES="
 	darling@0.23.0
 	darling_core@0.23.0
 	darling_macro@0.23.0
+	dasp_sample@0.11.0
 	data-url@0.3.2
 	datasketches@0.2.0
 	deranged@0.5.8
@@ -115,6 +122,7 @@ CRATES="
 	dtor@0.8.1
 	either@1.16.0
 	endi@1.1.1
+	enum-primitive-derive@0.3.0
 	enumflags2@0.7.12
 	enumflags2_derive@0.7.12
 	equivalent@1.0.2
@@ -132,6 +140,7 @@ CRATES="
 	fdeflate@0.3.7
 	fearless_simd@0.7.0
 	fearless_simd@1.2.0
+	filetime@0.2.30
 	find-msvc-tools@0.1.9
 	fixedbitset@0.5.7
 	flate2@1.1.9
@@ -153,6 +162,7 @@ CRATES="
 	futures-sink@0.3.32
 	futures-task@0.3.32
 	futures-util@0.3.32
+	futures@0.3.32
 	gdk-pixbuf-sys@0.18.0
 	gdk-sys@0.18.2
 	gethostname@1.1.0
@@ -239,8 +249,10 @@ CRATES="
 	kstring@2.0.5
 	kurbo@0.13.1
 	levenshtein_automata@0.2.1
+	libbz2-rs-sys@0.2.7
 	libc@0.2.186
 	libloading@0.8.9
+	libloading@0.9.1
 	libredox@0.1.18
 	libsqlite3-sys@0.38.1
 	linebender_resource_handle@0.1.1
@@ -252,6 +264,8 @@ CRATES="
 	log@0.4.33
 	lru@0.16.4
 	lz4_flex@0.13.1
+	mach2@0.6.0
+	matrixmultiply@0.3.11
 	measure_time@0.9.0
 	memchr@2.8.3
 	memmap2@0.9.11
@@ -265,6 +279,7 @@ CRATES="
 	moxcms@0.8.1
 	muldiv@1.0.1
 	murmurhash32@0.3.1
+	ndarray@0.17.2
 	ndk-context@0.1.1
 	ndk-sys@0.6.0+11769913
 	ndk@0.9.0
@@ -273,13 +288,19 @@ CRATES="
 	nom@8.0.0
 	notify-types@2.1.0
 	notify@8.2.0
+	num-complex@0.4.6
 	num-conv@0.2.2
+	num-derive@0.4.2
 	num-integer@0.1.47
 	num-rational@0.4.2
 	num-traits@0.2.19
 	num_enum@0.7.6
 	num_enum_derive@0.7.6
 	objc2-app-kit@0.3.2
+	objc2-audio-toolbox@0.3.2
+	objc2-avf-audio@0.3.2
+	objc2-core-audio-types@0.3.2
+	objc2-core-audio@0.3.2
 	objc2-core-foundation@0.3.2
 	objc2-core-graphics@0.3.2
 	objc2-core-text@0.3.2
@@ -297,6 +318,8 @@ CRATES="
 	ordered-channel@1.2.0
 	ordered-float@5.3.0
 	ordered-stream@0.2.0
+	ort-sys@2.0.0-rc.15
+	ort@2.0.0-rc.15
 	os_pipe@1.2.3
 	owned_ttf_parser@0.25.1
 	ownedbytes@0.9.0
@@ -334,6 +357,8 @@ CRATES="
 	polling@3.11.0
 	pollster@0.4.0
 	polycool@0.4.0
+	portable-atomic-util@0.2.8
+	portable-atomic@1.15.0
 	potential_utf@0.1.5
 	powerfmt@0.2.0
 	ppv-lite86@0.2.21
@@ -342,6 +367,7 @@ CRATES="
 	proc-macro2@1.0.106
 	pulldown-cmark-escape@0.11.0
 	pulldown-cmark@0.13.4
+	pulseaudio@0.3.2
 	pxfm@0.1.30
 	quick-error@2.0.1
 	quick-xml@0.41.0
@@ -359,6 +385,7 @@ CRATES="
 	ratex-lexer@0.1.14
 	ratex-types@0.1.14
 	raw-window-handle@0.6.2
+	rawpointer@0.2.1
 	rayon-core@1.13.0
 	rayon@1.12.0
 	read-fonts@0.41.0
@@ -440,6 +467,7 @@ CRATES="
 	tantivy-stacker@0.7.0
 	tantivy-tokenizer-api@0.7.0
 	tantivy@0.26.1
+	tar@0.4.46
 	target-lexicon@0.12.16
 	target-lexicon@0.13.5
 	tempfile@3.27.0
@@ -575,6 +603,7 @@ CRATES="
 	x11-dl@2.21.0
 	x11rb-protocol@0.13.2
 	x11rb@0.13.2
+	xattr@1.6.1
 	xcursor@0.3.11
 	xkbcommon-dl@0.4.2
 	xkeysym@0.2.1
@@ -652,6 +681,7 @@ DEPEND="
 RDEPEND="
 	${DEPEND}
 	dev-libs/wayland
+	media-libs/alsa-lib
 	media-libs/freetype
 	media-libs/gst-plugins-good
 	x11-libs/libX11
