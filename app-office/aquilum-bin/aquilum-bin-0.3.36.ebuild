@@ -20,6 +20,7 @@ S="${WORKDIR}"
 
 RDEPEND="
 	dev-libs/glib
+	media-libs/alsa-lib
 	media-libs/fontconfig
 	media-libs/freetype
 	media-libs/gstreamer
