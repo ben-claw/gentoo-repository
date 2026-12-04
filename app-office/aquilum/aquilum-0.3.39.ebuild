@@ -672,6 +672,7 @@ S="${WORKDIR}/Aquilum-${PV}/${MY_PN}"
 
 DEPEND="
 	>=dev-libs/glib-2.56:2
+	media-libs/alsa-lib
 	media-libs/fontconfig
 	>=media-libs/gstreamer-1.14
 	>=media-libs/gst-plugins-base-1.14
@@ -681,7 +682,6 @@ DEPEND="
 RDEPEND="
 	${DEPEND}
 	dev-libs/wayland
-	media-libs/alsa-lib
 	media-libs/freetype
 	media-libs/gst-plugins-good
 	x11-libs/libX11
