@@ -105,9 +105,10 @@ CRATES="
 	darling_core@0.23.0
 	darling_macro@0.23.0
 	dasp_sample@0.11.0
-	data-url@0.3.2
 	datasketches@0.2.0
 	deranged@0.5.8
+	derive_more-impl@2.1.1
+	derive_more@2.1.1
 	digest@0.11.3
 	dispatch2@0.3.1
 	displaydoc@0.2.6
@@ -265,7 +266,6 @@ CRATES="
 	lru@0.16.4
 	lz4_flex@0.13.1
 	mach2@0.6.0
-	matrixmultiply@0.3.11
 	measure_time@0.9.0
 	memchr@2.8.3
 	memmap2@0.9.11
@@ -279,7 +279,6 @@ CRATES="
 	moxcms@0.8.1
 	muldiv@1.0.1
 	murmurhash32@0.3.1
-	ndarray@0.17.2
 	ndk-context@0.1.1
 	ndk-sys@0.6.0+11769913
 	ndk@0.9.0
@@ -288,7 +287,6 @@ CRATES="
 	nom@8.0.0
 	notify-types@2.1.0
 	notify@8.2.0
-	num-complex@0.4.6
 	num-conv@0.2.2
 	num-derive@0.4.2
 	num-integer@0.1.47
@@ -318,8 +316,6 @@ CRATES="
 	ordered-channel@1.2.0
 	ordered-float@5.3.0
 	ordered-stream@0.2.0
-	ort-sys@2.0.0-rc.15
-	ort@2.0.0-rc.15
 	os_pipe@1.2.3
 	owned_ttf_parser@0.25.1
 	ownedbytes@0.9.0
@@ -346,7 +342,6 @@ CRATES="
 	phf_shared@0.11.3
 	phf_shared@0.13.1
 	pic-scale@0.7.12
-	pico-args@0.5.0
 	pin-project-internal@1.1.13
 	pin-project-lite@0.2.17
 	pin-project@1.1.13
@@ -357,7 +352,6 @@ CRATES="
 	polling@3.11.0
 	pollster@0.4.0
 	polycool@0.4.0
-	portable-atomic-util@0.2.8
 	portable-atomic@1.15.0
 	potential_utf@0.1.5
 	powerfmt@0.2.0
@@ -385,7 +379,6 @@ CRATES="
 	ratex-lexer@0.1.14
 	ratex-types@0.1.14
 	raw-window-handle@0.6.2
-	rawpointer@0.2.1
 	rayon-core@1.13.0
 	rayon@1.12.0
 	read-fonts@0.41.0
@@ -396,9 +389,7 @@ CRATES="
 	regex-automata@0.4.15
 	regex-syntax@0.8.11
 	regex@1.13.0
-	resvg@0.47.0
 	rfd@0.16.0
-	rgb@0.8.53
 	ring@0.17.14
 	roxmltree@0.21.1
 	rsqlite-vfs@0.1.1
@@ -434,7 +425,6 @@ CRATES="
 	simd-adler32@0.3.9
 	simd_cesu8@1.2.0
 	simdutf8@0.1.5
-	simplecss@0.2.2
 	siphasher@1.0.3
 	sketches-ddsketch@0.4.0
 	skrifa@0.44.0
@@ -444,6 +434,13 @@ CRATES="
 	smithay-client-toolkit@0.21.1
 	smol_str@0.3.6
 	softbuffer@0.4.8
+	sonora-aec3@0.3.0
+	sonora-agc2@0.3.0
+	sonora-common-audio@0.3.0
+	sonora-fft@0.3.0
+	sonora-ns@0.3.0
+	sonora-simd@0.3.0
+	sonora@0.3.0
 	sqlite-wasm-rs@0.5.5
 	stable_deref_trait@1.2.1
 	static_assertions@1.1.0
@@ -451,7 +448,6 @@ CRATES="
 	strict-num@0.1.1
 	strsim@0.11.1
 	subtle@2.6.1
-	svgtypes@0.16.1
 	syn@2.0.118
 	syn@3.0.6
 	synstructure@0.13.2
@@ -505,17 +501,16 @@ CRATES="
 	typetag@0.2.22
 	uds_windows@1.2.1
 	ui-events@0.3.0
-	understory_virtual_list@0.1.2
 	unicase@2.9.0
 	unicode-ident@1.0.24
 	unicode-normalization@0.1.25
 	unicode-segmentation@1.13.3
 	unicode-width@0.2.2
+	unicode-xid@0.2.6
 	untrusted@0.9.0
 	ureq@2.12.1
 	url@2.5.8
 	urlencoding@2.1.3
-	usvg@0.47.0
 	utf8-ranges@1.0.5
 	utf8_iter@1.0.4
 	uuid@1.23.5
@@ -607,7 +602,6 @@ CRATES="
 	xcursor@0.3.11
 	xkbcommon-dl@0.4.2
 	xkeysym@0.2.1
-	xmlwriter@0.1.0
 	xmp-writer@0.3.3
 	yeslogic-fontconfig-sys@6.0.1
 	yoke-derive@0.8.2
@@ -638,7 +632,6 @@ CRATES="
 "
 
 declare -A GIT_CRATES=(
-	[linebender_include_doc_path]='https://github.com/linebender/xilem;271a27a6d4a930f7878d404f9014e3c50a3a9b88;xilem-%commit%/include_doc_path'
 	[tree_arena]='https://github.com/linebender/xilem;271a27a6d4a930f7878d404f9014e3c50a3a9b88;xilem-%commit%/tree_arena'
 )
 
@@ -659,7 +652,7 @@ LICENSE="AGPL-3"
 # Dependent crate licenses
 LICENSE+="
 	Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD-2 BSD Boost-1.0
-	CC0-1.0 CDLA-Permissive-2.0 ISC MIT Unicode-3.0 ZLIB
+	CC0-1.0 CDLA-Permissive-2.0 ISC MIT Unicode-3.0 ZLIB BZIP2
 "
 
 SLOT="0"

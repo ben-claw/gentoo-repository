@@ -1,5 +1,5 @@
 diff --git a/aquilum-app/Cargo.lock b/aquilum-app/Cargo.lock
-index 3ce4f1f..360a3b3 100644
+index 8620f71..b3278a2 100644
 --- aquilum-app/Cargo.lock
 +++ aquilum-app/Cargo.lock
 @@ -34,23 +34,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -77,9 +77,9 @@ index 3ce4f1f..360a3b3 100644
   "thiserror 2.0.18",
  ]
  
-@@ -277,9 +238,7 @@ dependencies = [
+@@ -281,9 +242,7 @@ dependencies = [
  name = "aquilum-native"
- version = "0.3.37"
+ version = "0.4.2"
  dependencies = [
 - "accesskit_macos",
   "accesskit_unix",
@@ -87,13 +87,14 @@ index 3ce4f1f..360a3b3 100644
   "aq_trace",
   "aquilum-core",
   "arboard",
-@@ -298,21 +257,11 @@ dependencies = [
+@@ -302,22 +261,11 @@ dependencies = [
   "gstreamer-video",
   "hayro",
   "image",
 - "jni",
   "jpeg-decoder",
   "krilla",
+- "libloading 0.9.1",
   "masonry",
   "mermaid-rs-renderer",
   "minisign-verify",
@@ -109,7 +110,7 @@ index 3ce4f1f..360a3b3 100644
   "png",
   "pulldown-cmark",
   "ratex-font",
-@@ -332,8 +281,6 @@ dependencies = [
+@@ -337,8 +285,6 @@ dependencies = [
   "unicode-segmentation",
   "uuid",
   "vello_cpu",
@@ -118,7 +119,7 @@ index 3ce4f1f..360a3b3 100644
   "winit",
   "write-fonts",
   "wuff",
-@@ -348,11 +295,11 @@ dependencies = [
+@@ -353,11 +299,11 @@ dependencies = [
   "clipboard-win",
   "image",
   "log",
@@ -133,7 +134,7 @@ index 3ce4f1f..360a3b3 100644
   "parking_lot",
   "percent-encoding",
   "windows-sys 0.60.2",
-@@ -671,22 +618,13 @@ dependencies = [
+@@ -676,22 +622,13 @@ dependencies = [
   "hybrid-array",
  ]
  
@@ -157,7 +158,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -968,7 +906,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -973,7 +910,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "6f02e8d0327b42d3e2e4ab2119af397344eb9fc54a34bf0ddeaa1277af8681f1"
  dependencies = [
   "alsa",
@@ -166,7 +167,7 @@ index 3ce4f1f..360a3b3 100644
   "coreaudio-rs",
   "dasp_sample",
   "futures",
-@@ -980,13 +918,13 @@ dependencies = [
+@@ -985,13 +922,13 @@ dependencies = [
   "ndk-context",
   "num-derive",
   "num-traits",
@@ -182,7 +183,7 @@ index 3ce4f1f..360a3b3 100644
   "portable-atomic",
   "pulseaudio",
   "web-sys",
-@@ -1164,9 +1102,9 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -1185,9 +1122,9 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "1e0e367e4e7da84520dedcac1901e4da967309406d1e51017ae1abfb97adbd38"
  dependencies = [
   "bitflags",
@@ -194,7 +195,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -1489,10 +1427,10 @@ dependencies = [
+@@ -1510,10 +1447,10 @@ dependencies = [
   "hashbrown 0.17.1",
   "linebender_resource_handle",
   "memmap2",
@@ -207,7 +208,7 @@ index 3ce4f1f..360a3b3 100644
   "parlance",
   "read-fonts 0.41.0",
   "roxmltree",
-@@ -3028,22 +2966,6 @@ dependencies = [
+@@ -3001,22 +2938,6 @@ dependencies = [
   "syn 2.0.118",
  ]
  
@@ -230,7 +231,7 @@ index 3ce4f1f..360a3b3 100644
  [[package]]
  name = "objc2"
  version = "0.6.5"
-@@ -3053,22 +2975,6 @@ dependencies = [
+@@ -3026,22 +2947,6 @@ dependencies = [
   "objc2-encode",
  ]
  
@@ -253,7 +254,7 @@ index 3ce4f1f..360a3b3 100644
  [[package]]
  name = "objc2-app-kit"
  version = "0.3.2"
-@@ -3076,11 +2982,11 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3049,11 +2954,11 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "d49e936b501e5c5bf01fda3a9452ff86dc3ea98ad5f283e1455153142d97518c"
  dependencies = [
   "bitflags",
@@ -268,7 +269,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -3091,34 +2997,11 @@ checksum = "6948501a91121d6399b79abaa33a8aa4ea7857fe019f341b8c23ad6e81b79b08"
+@@ -3064,34 +2969,11 @@ checksum = "6948501a91121d6399b79abaa33a8aa4ea7857fe019f341b8c23ad6e81b79b08"
  dependencies = [
   "bitflags",
   "libc",
@@ -305,7 +306,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -3128,8 +3011,8 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3101,8 +2983,8 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "13a380031deed8e99db00065c45937da434ca987c034e13b87e4441f9e4090be"
  dependencies = [
   "bitflags",
@@ -316,7 +317,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -3139,10 +3022,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3112,10 +2994,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "e1eebcea8b0dbff5f7c8504f3107c68fc061a3eb44932051c8cf8a68d969c3b2"
  dependencies = [
   "dispatch2",
@@ -329,7 +330,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -3152,19 +3035,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3125,19 +3007,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "5a89f2ec274a0cf4a32642b2991e8b351a404d290da87bb6a9a9d8632490bd1c"
  dependencies = [
   "bitflags",
@@ -350,7 +351,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -3174,10 +3045,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3147,10 +3017,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "2a180dd8642fa45cdb7dd721cd4c11b1cadd4929ce112ebd8b9f5803cc79d536"
  dependencies = [
   "bitflags",
@@ -363,7 +364,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -3187,51 +3058,11 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3160,51 +3030,11 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "e022c9d066895efa1345f8e33e584b9f958da2fd4cd116792e15e07e4720a807"
  dependencies = [
   "bitflags",
@@ -416,7 +417,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -3251,12 +3082,8 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3224,12 +3054,8 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "d425caf1df73233f29fd8a5c3e5edbc30d2d4307870f802d18f00d83dc5141a6"
  dependencies = [
   "bitflags",
@@ -429,7 +430,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -3265,18 +3092,6 @@ version = "4.1.0"
+@@ -3238,18 +3064,6 @@ version = "4.1.0"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "ef25abbcd74fb2609453eb695bd2f860d389e457f67dc17cafc8b8cbc89d0c33"
  
@@ -448,7 +449,7 @@ index 3ce4f1f..360a3b3 100644
  [[package]]
  name = "objc2-foundation"
  version = "0.3.2"
-@@ -3284,23 +3099,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3257,23 +3071,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "e3e0adef53c21f888deb4fa59fc59f7eb17404926ee8a6f59f5df0fd7f9f3272"
  dependencies = [
   "bitflags",
@@ -474,7 +475,7 @@ index 3ce4f1f..360a3b3 100644
  [[package]]
  name = "objc2-io-surface"
  version = "0.3.2"
-@@ -3308,58 +3112,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3281,58 +3084,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "180788110936d59bab6bd83b6060ffdfffb3b922ba1396b312ae795e1de9d81d"
  dependencies = [
   "bitflags",
@@ -534,7 +535,7 @@ index 3ce4f1f..360a3b3 100644
  [[package]]
  name = "objc2-quartz-core"
  version = "0.3.2"
-@@ -3367,9 +3123,9 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3340,9 +3095,9 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "96c1358452b371bf9f104e21ec536d37a650eb10f7ee379fff67d2e08d537f1f"
  dependencies = [
   "bitflags",
@@ -546,7 +547,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -3379,9 +3135,9 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -3352,9 +3107,9 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "d87d638e33c06f577498cbcc50491496a3ed4246998a7fbba7ccb98b1e7eab22"
  dependencies = [
   "bitflags",
@@ -558,7 +559,7 @@ index 3ce4f1f..360a3b3 100644
  ]
  
  [[package]]
-@@ -4207,14 +3963,14 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -4125,14 +3880,14 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "a15ad77d9e70a92437d8f74c35d99b4e4691128df018833e99f90bcd36152672"
  dependencies = [
   "ashpd",
@@ -577,7 +578,7 @@ index 3ce4f1f..360a3b3 100644
   "pollster",
   "raw-window-handle",
   "urlencoding",
-@@ -4673,11 +4429,11 @@ dependencies = [
+@@ -4573,11 +4328,11 @@ dependencies = [
   "js-sys",
   "memmap2",
   "ndk",
@@ -592,7 +593,7 @@ index 3ce4f1f..360a3b3 100644
   "raw-window-handle",
   "redox_syscall 0.5.18",
   "rustix 1.1.4",
-@@ -6103,15 +5859,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -6049,15 +5804,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "23343ec0ea7ac6aa72f38009a6ff66fb63bcf6395e0622fba72794d2a762ab42"
  dependencies = [
   "bitflags",
@@ -612,7 +613,7 @@ index 3ce4f1f..360a3b3 100644
   "raw-window-handle",
   "smol_str",
   "tracing",
-@@ -6125,12 +5881,12 @@ version = "0.31.0-beta.3"
+@@ -6071,12 +5826,12 @@ version = "0.31.0-beta.3"
  source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "e90422ff1c04502aaaac1dad1d099791c2bbb3fbb3f823019e0ce5cdeee04025"
  dependencies = [
@@ -628,7 +629,7 @@ index 3ce4f1f..360a3b3 100644
   "smol_str",
   "tracing",
   "winit-core",
-@@ -6178,12 +5934,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+@@ -6124,12 +5879,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
  checksum = "83315a3ea1739c8466cf23d35e3b0a2cb20c9515d8857666b633afef484740b5"
  dependencies = [
   "bitflags",
@@ -645,18 +646,19 @@ index 3ce4f1f..360a3b3 100644
   "raw-window-handle",
   "smol_str",
 diff --git a/aquilum-app/native/Cargo.toml b/aquilum-app/native/Cargo.toml
-index 8e9ab65..64302cd 100644
+index 2b70a89..5ca1fa4 100644
 --- aquilum-app/native/Cargo.toml
 +++ aquilum-app/native/Cargo.toml
-@@ -76,31 +76,9 @@ softbuffer = "0.4.8"
+@@ -74,31 +74,9 @@ cpal = "0.18"
  arboard = { version = "3", default-features = false, features = ["image-data", "wayland-data-control"] }
  rfd = "0.16"
  
 -[target.'cfg(target_os = "android")'.dependencies]
 -winit = { version = "=0.31.0-beta.3", features = ["android-game-activity"] }
 -jni = "0.22"
--ndk = { version = "0.9", default-features = false, features = ["rwh_06", "nativewindow"] }
+-ndk = { version = "0.9", default-features = false, features = ["rwh_06"] }
 -ndk-sys = "0.6"
+-libloading = "0.9"
 -
 -[target.'cfg(target_os = "macos")'.dependencies]
 -accesskit_macos = "=0.26.3"
@@ -673,8 +675,7 @@ index 8e9ab65..64302cd 100644
  
 -[target.'cfg(target_os = "windows")'.dependencies]
 -windows-core = "0.62"
--windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D11", "Win32_Graphics_DirectManipulation", "Win32_Graphics_Dwm", "Win32_Graphics_Dxgi", "Win32_Graphics_Dxgi_Common", "Win32_Graphics_Gdi", "Win32_Graphics_Imaging", "Win32_Media_Audio", "Win32_Media_MediaFoundation", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_Variant", "Win32_System_LibraryLoader", "Win32_System_Memory", "Win32_System_ProcessStatus", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Threading", "Win32_System_Registry", "Win32_UI_Input_Pointer", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_WindowsAndMessaging"] }
--# Под accesskit 0.24 из Masonry: та же версия, что у accesskit_winit 0.32.
+-windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D11", "Win32_Graphics_DirectManipulation", "Win32_Graphics_Dwm", "Win32_Graphics_Dxgi", "Win32_Graphics_Dxgi_Common", "Win32_Graphics_Gdi", "Win32_Media_Audio", "Win32_Media_MediaFoundation", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_Variant", "Win32_System_LibraryLoader", "Win32_System_Memory", "Win32_System_ProcessStatus", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Threading", "Win32_System_Registry", "Win32_System_SystemInformation", "Win32_UI_Input_Pointer", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_WindowsAndMessaging"] }
 -accesskit_windows = "=0.32.1"
 -
  [target.'cfg(target_os = "linux")'.dependencies]
